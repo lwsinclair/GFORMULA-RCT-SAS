@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-06-18T15:44:07Z",
+  "_captured_run_id": "r_019edb66c12b7c0085eff014fecad376",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote sample (100 rows, 18 columns).",
+    "NOTE: PROC MEANS",
+    "NOTE: Unlicensed mode - output limited to 100 observations."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

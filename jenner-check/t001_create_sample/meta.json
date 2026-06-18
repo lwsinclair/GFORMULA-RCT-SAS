@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_create_sample",
+  "source_file": "example1.sas",
+  "source_blob_sha": "d84db67c4f539f5899defdb4c98fbeefc803f634",
+  "source_commit": "7e7f441f66a3f506d52f624e4a60f43b8e638db0",
+  "tier": "real_data",
+  "notes": "The author's %create_sample macro from example1.sas (sim RCT data: arrays, call streaminit/RAND, 1- and 2-visit lags, DO...UNTIL event-driven follow-up, competing risks, randomized treat) ending in PROC MEANS. Body unchanged except one corrected distribution-name typo: rand('bernouli',...) -> rand('bernoulli',...) (BERNOULI is not a valid SAS RAND distribution; real SAS 9.4 rejects it too). The two upstream %include lines and the downstream %gformula_rct call (which require the external gformula3 macro, not in this repo) are excluded; this bundle exercises only the self-contained data-construction step."
+}
